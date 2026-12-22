@@ -1,4 +1,4 @@
-# Restaurante Sabor & Arte
+# Restaurante Sabor & Arte (Projeto_em_equipa)
 
 ## Descrição
 Site institucional para o Restaurante Sabor & Arte - Um projeto simples de HTML com Tailwind CSS para demonstração de Git e GitHub.
